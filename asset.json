@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "schema": 1,
+  "name": "mouth-tissue",
+  "title": "Mouth tissue",
+  "description": "Enamel, gums and tongue for Blender and Cycles.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/mouth-tissue",
+  "tags": ["character", "enamel", "gum", "human", "mouth", "tongue", "tooth"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Enamel", "kind": "material", "file": "Mouth tissue.blend", "attributes": ["Whiteness", "tip"]},
+      {"name": "Gum", "kind": "material", "file": "Mouth tissue.blend"},
+      {"name": "Tongue", "kind": "material", "file": "Mouth tissue.blend"}
+    ]
+  }
+}
